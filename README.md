@@ -14,7 +14,7 @@ Atividade realizada visando obtenção de nota na matéria Projetos do curso de 
 |**JavaScript**|Lógica e Back-End|
 |**Node.js**|Servidor Back-End|
 |**MySQL**|Base de dados|
-## O que foi realizado por cada um
+## Funções de cada integrante
 |O que realizou|Quem realizou|
 |-|-|
 |Front-End|Leandro e Otávio|
