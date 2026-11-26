@@ -1,10 +1,10 @@
-# CRONOSesi - SENAI
+# CRONOSESI - SENAI
 Atividade realizada visando obtenção de nota na matéria Projetos do curso de Desenvolvimento de Sistemas - SENAI
 ## Grupo
-- Leandro Imenes de Oliveira
-- Heitor Dorigan de Angeli
-- Otávio Augusto Barbosa
 - Eduardo Moretti Varotti
+- Heitor Dorigan de Angeli
+- Leandro Imenes de Oliveira
+- Otávio Augusto Barbosa
 
 ## Tecnologias Utilizadas
 |Tecnologia|Para que foi usada|
